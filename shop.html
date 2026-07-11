@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURELIA — Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=20260711g">
+</head>
+<body>
+
+<div class="page-transition-overlay" id="pageTransitionOverlay">
+  <i class="pto-slat" style="--i:0"></i><i class="pto-slat" style="--i:1"></i><i class="pto-slat" style="--i:2"></i><i class="pto-slat" style="--i:3"></i><i class="pto-slat" style="--i:4"></i>
+  <span class="pto-mark">AURELIA</span>
+</div>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">AURELIA</a>
+    <ul class="nav-links">
+      <li><a href="index.html#collection" data-i18n="nav.collection">Collection</a></li>
+      <li><a href="index.html#lookbook" data-i18n="nav.lookbook">Lookbook</a></li>
+      <li><a href="index.html#atelier" data-i18n="nav.atelier">Atelier</a></li>
+      <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-switch" id="langSwitch">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ru">RU</button>
+        <button type="button" data-lang="kz">KZ</button>
+      </div>
+      <a href="shop.html?cat=all" class="nav-cta" data-i18n="nav.cta">Shop the Edit</a>
+      <button class="burger" aria-label="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<section class="shop-head">
+  <div class="wrap">
+    <div class="breadcrumb shop-crumb">
+      <a href="index.html" data-i18n="shopPage.back">Back to home</a>
+    </div>
+    <span class="eyebrow"><b></b> <span data-i18n="cats.eyebrow">Shop by Line</span></span>
+    <h1 id="shopTitle"></h1>
+    <p class="shop-sub"><span id="shopCount"></span> · <span data-i18n="shopPage.sub">Made to order in limited runs.</span></p>
+  </div>
+</section>
+
+<section class="section shop-body">
+  <div class="wrap">
+    <div class="filter-bar reveal in">
+      <div class="filter-bar-bg"></div>
+      <div class="filter-bar-shade"></div>
+      <div class="filter-chips" id="filterChips">
+        <button type="button" data-cat="all" data-i18n="shop.all">All</button>
+        <button type="button" data-cat="dresses" data-i18n="shop.dresses">Dresses</button>
+        <button type="button" data-cat="outerwear" data-i18n="shop.outerwear">Outerwear</button>
+        <button type="button" data-cat="sets" data-i18n="shop.sets">Sets</button>
+        <button type="button" data-cat="basics" data-i18n="shop.basics">Basics</button>
+      </div>
+      <div class="sort-select">
+        <select id="sortSelect">
+          <option value="newest" data-i18n="shop.newest">Newest</option>
+          <option value="priceLow" data-i18n="shop.priceLow">Price: Low to High</option>
+          <option value="priceHigh" data-i18n="shop.priceHigh">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+    <div class="col-grid" id="colGrid" data-stagger></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-photo"></div>
+  <div class="footer-shade"></div>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">AURELIA</a>
+        <p data-i18n="footer.brandP">Considered ready-to-wear, made in small runs. Cut for movement, built to be worn — not just photographed.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.shop">Shop</h4>
+        <a href="shop.html?cat=all" data-i18n="footer.new">New Arrivals</a>
+        <a href="shop.html?cat=dresses" data-i18n="footer.evening">Eveningwear</a>
+        <a href="shop.html?cat=outerwear" data-i18n="footer.outer">Outerwear</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.house">House</h4>
+        <a href="index.html#atelier" data-i18n="footer.atelierLink">The Atelier</a>
+        <a href="index.html#lookbook" data-i18n="footer.lookbookLink">Lookbook</a>
+        <a href="index.html#contact" data-i18n="footer.contactLink">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.follow">Follow</h4>
+        <a href="index.html#lookbook" data-i18n="footer.ig">Instagram</a>
+        <a href="index.html#lookbook" data-i18n="footer.pin">Pinterest</a>
+        <a href="index.html#lookbook" data-i18n="footer.tiktok">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copy">© 2026 Aurelia. All rights reserved.</span>
+      <span data-i18n="footer.demo">This is a concept brand &amp; demo site — no real products are sold here yet.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js?v=20260711g"></script>
+<script src="js/i18n.js?v=20260711g"></script>
+<script src="js/transitions.js?v=20260711g"></script>
+<script src="js/animations.js?v=20260711g"></script>
+<script src="js/cards.js?v=20260711g"></script>
+<script>
+  const VALID_CATS = ["all","dresses","outerwear","sets","basics"];
+  const urlCat = new URLSearchParams(location.search).get("cat");
+  let activeCategory = VALID_CATS.includes(urlCat) ? urlCat : "all";
+  let activeSort = "newest";
+
+  function priceNum(id){ return parseInt(PRODUCTS[id].price.replace(/[^0-9]/g, ""), 10); }
+  function sortedFilteredIds(){
+    let ids = PRODUCT_ORDER.filter(id => activeCategory === "all" || PRODUCTS[id].category === activeCategory);
+    if(activeSort === "priceLow") ids = ids.slice().sort((a,b) => priceNum(a) - priceNum(b));
+    else if(activeSort === "priceHigh") ids = ids.slice().sort((a,b) => priceNum(b) - priceNum(a));
+    return ids;
+  }
+
+  function renderShop(t){
+    const ids = sortedFilteredIds();
+    document.getElementById("shopTitle").textContent =
+      activeCategory === "all" ? t.cats.allTitle : t.shop[activeCategory];
+    document.getElementById("shopCount").textContent = `${ids.length} ${t.shopPage.count}`;
+    document.querySelectorAll("#filterChips button").forEach(b =>
+      b.classList.toggle("active", b.dataset.cat === activeCategory));
+    renderProductGrid(document.getElementById("colGrid"), ids, t, { badges:true, quickSizes:true });
+    initStagger();
+  }
+
+  document.getElementById("filterChips").addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-cat]");
+    if(!btn) return;
+    activeCategory = btn.dataset.cat;
+    // Keep the URL shareable/back-button-friendly without a page reload.
+    const u = new URL(location.href);
+    u.searchParams.set("cat", activeCategory);
+    history.replaceState(null, "", u);
+    renderShop(I18N[currentLang]);
+  });
+  document.getElementById("sortSelect").addEventListener("change", (e) => {
+    activeSort = e.target.value;
+    renderShop(I18N[currentLang]);
+  });
+
+  function onLanguageChange(t){
+    renderShop(t);
+  }
+</script>
+</body>
+</html>

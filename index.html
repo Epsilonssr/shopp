@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURELIA — Considered Luxury, Made In Small Runs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=20260711g">
+</head>
+<body>
+
+<div class="page-transition-overlay" id="pageTransitionOverlay">
+  <i class="pto-slat" style="--i:0"></i><i class="pto-slat" style="--i:1"></i><i class="pto-slat" style="--i:2"></i><i class="pto-slat" style="--i:3"></i><i class="pto-slat" style="--i:4"></i>
+  <span class="pto-mark">AURELIA</span>
+</div>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">AURELIA</a>
+    <ul class="nav-links">
+      <li><a href="#collection" data-i18n="nav.collection">Collection</a></li>
+      <li><a href="#lookbook" data-i18n="nav.lookbook">Lookbook</a></li>
+      <li><a href="#atelier" data-i18n="nav.atelier">Atelier</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-switch" id="langSwitch">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ru">RU</button>
+        <button type="button" data-lang="kz">KZ</button>
+      </div>
+      <a href="#collection" class="nav-cta" data-i18n="nav.cta">Shop the Edit</a>
+      <button class="burger" aria-label="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy reveal in">
+      <span class="eyebrow"><b></b> <span data-i18n="hero.eyebrow">Resort '26 — Coastal Edit</span></span>
+      <h1><span data-i18n="hero.h1a">Considered luxury,</span><br><span class="accent" data-i18n="hero.h1b">worn in real light.</span></h1>
+      <p class="lede" data-i18n="hero.lede">Small-run eveningwear and elevated ready-to-wear, cut for movement and shot the way you'll actually live in it — golden hour on the rocks, quiet portraits, off-duty on a Sunday.</p>
+      <div class="hero-actions">
+        <a href="#collection" class="btn-solid" data-i18n="hero.btn1">Shop the Collection</a>
+        <a href="#atelier" class="btn-outline" data-i18n="hero.btn2">The Atelier</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="press">
+  <div class="press-photo"></div>
+  <div class="press-shade"></div>
+  <div class="press-track" id="pressTrack"></div>
+</div>
+
+<section class="ticker-section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><b></b> <span data-i18n="ticker.eyebrow">The Feed</span></span>
+      <h2><span data-i18n="ticker.h2a">Every frame,</span> <span class="accent" data-i18n="ticker.h2b">always moving</span></h2>
+      <p data-i18n="ticker.p">The whole archive on one moving wall — hover a row to hold it still.</p>
+    </div>
+  </div>
+  <div class="ticker-wall" id="tickerWall"></div>
+</section>
+
+<section class="section" id="collection">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><b></b> <span data-i18n="cats.eyebrow">Shop by Line</span></span>
+      <h2><span data-i18n="cats.h2a">Choose your</span> <span class="accent" data-i18n="cats.h2b">line</span></h2>
+      <p data-i18n="cats.p">Four lines, one standard. Pick a direction — the pieces are waiting on the other side.</p>
+    </div>
+    <div class="cat-tiles" id="catTiles"></div>
+  </div>
+</section>
+
+<section class="banner">
+  <div class="banner-bg" data-parallax="0.1"></div>
+  <div class="banner-shade"></div>
+  <div class="banner-inner reveal">
+    <span class="eyebrow"><b></b> <span data-i18n="banner.eyebrow">Now Live</span></span>
+    <h2 data-i18n="banner.h1">New Season</h2>
+    <p data-i18n="banner.p">Six pieces, shot in real light — available in limited runs.</p>
+    <a href="#collection" class="btn-solid" data-i18n="banner.cta">Shop the Drop</a>
+  </div>
+</section>
+
+<section class="section new-season-section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><b></b> <span data-i18n="newSeason.eyebrow">The Drop</span></span>
+      <h2><span data-i18n="newSeason.h2a">Eight new pieces,</span> <span class="accent" data-i18n="newSeason.h2b">in motion</span></h2>
+      <p data-i18n="newSeason.p">This season's arrivals, shot in real light.</p>
+    </div>
+  </div>
+  <div class="orbit-band" id="orbitBand"></div>
+</section>
+
+<section class="section" id="lookbook" style="background:var(--panel);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><b></b> <span data-i18n="lookbook.eyebrow">Lookbook</span></span>
+      <h2><span data-i18n="lookbook.h2a">Shot where we'd</span> <span class="accent" data-i18n="lookbook.h2b">actually</span> <span data-i18n="lookbook.h2c">wear it</span></h2>
+      <p data-i18n="lookbook.p">Coastal rocks, desert light, quiet studio portraits — no set, no styling tricks, just the pieces.</p>
+    </div>
+    <div class="look-grid" id="lookGrid" data-stagger></div>
+  </div>
+</section>
+
+<section class="section trail-section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><b></b> <span data-i18n="trail.eyebrow">The Sweep</span></span>
+      <h2><span data-i18n="trail.h2a">Frames that</span> <span class="accent" data-i18n="trail.h2b">follow the light</span></h2>
+      <p data-i18n="trail.p">A trail of photographs sweeps the band on its own — move your cursor inside to lead it.</p>
+    </div>
+  </div>
+  <div class="trail-band" id="trailBand">
+    <div class="trail-layer" id="trailLayer"></div>
+  </div>
+</section>
+
+<section class="section" id="moodboard">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><b></b> <span data-i18n="moodboard.eyebrow">The Mood</span></span>
+      <h2><span data-i18n="moodboard.h2a">Pinned to the</span> <span class="accent" data-i18n="moodboard.h2b">board</span></h2>
+      <p data-i18n="moodboard.p">A handful of frames from the archive — hover to spread them out.</p>
+    </div>
+    <div class="bounce-wrap reveal">
+      <div id="bounceCards"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section atelier" id="atelier">
+  <div class="atelier-photo" data-parallax="0.08"></div>
+  <div class="atelier-shade"></div>
+  <div class="wrap atelier-grid">
+    <div class="reveal">
+      <span class="eyebrow"><b></b> <span data-i18n="atelier.eyebrow">The Atelier</span></span>
+      <h2><span data-i18n="atelier.h2a">Made in small runs,</span> <span class="accent" data-i18n="atelier.h2b">worn for years</span></h2>
+      <p data-i18n="atelier.p">Aurelia is a considered ready-to-wear house — every piece cut, fitted, and finished by a small team, never more than forty units per style. We build clothes to be photographed in real light and worn long after the shoot ends.</p>
+      <div class="atelier-stats">
+        <div><b data-count data-i18n="atelier.stat1n">40</b><span data-i18n="atelier.stat1l">Units per run</span></div>
+        <div><b data-count data-i18n="atelier.stat2n">6</b><span data-i18n="atelier.stat2l">Fittings per piece</span></div>
+        <div><b data-count data-i18n="atelier.stat3n">2026</b><span data-i18n="atelier.stat3l">Founded</span></div>
+      </div>
+    </div>
+    <div class="atelier-art reveal">
+      <img src="images/product-camel-coat.jpg" alt="Aurelia atelier — camel wool coat detail">
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="cta-photo" data-parallax="0.1"></div>
+  <div class="cta-shade"></div>
+  <div class="wrap">
+    <h2 class="reveal"><span data-i18n="cta.h2a">Join the</span> <span class="accent" data-i18n="cta.h2b">next</span> <span data-i18n="cta.h2c">run</span></h2>
+    <p class="reveal" data-i18n="cta.p">One email a month. New pieces, fitting notes, and first access before public release.</p>
+    <form class="cta-form reveal" id="ctaForm">
+      <input type="email" required id="ctaEmail" data-i18n-placeholder="cta.placeholder" placeholder="your@email.com">
+      <button type="submit" data-i18n="cta.btn">Notify Me</button>
+    </form>
+    <p class="cta-note" id="ctaNote" data-i18n="cta.note">No spam. Just the next run, once a month.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-photo"></div>
+  <div class="footer-shade"></div>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">AURELIA</a>
+        <p data-i18n="footer.brandP">Considered ready-to-wear, made in small runs. Cut for movement, built to be worn — not just photographed.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.shop">Shop</h4>
+        <a href="#collection" data-i18n="footer.new">New Arrivals</a>
+        <a href="#collection" data-i18n="footer.evening">Eveningwear</a>
+        <a href="#collection" data-i18n="footer.outer">Outerwear</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.house">House</h4>
+        <a href="#atelier" data-i18n="footer.atelierLink">The Atelier</a>
+        <a href="#lookbook" data-i18n="footer.lookbookLink">Lookbook</a>
+        <a href="#contact" data-i18n="footer.contactLink">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.follow">Follow</h4>
+        <a href="#lookbook" data-i18n="footer.ig">Instagram</a>
+        <a href="#lookbook" data-i18n="footer.pin">Pinterest</a>
+        <a href="#lookbook" data-i18n="footer.tiktok">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copy">© 2026 Aurelia. All rights reserved.</span>
+      <span id="footerDemo" data-i18n="footer.demo">This is a concept brand &amp; demo site — no real products are sold here yet.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="js/data.js?v=20260711g"></script>
+<script src="js/i18n.js?v=20260711g"></script>
+<script src="js/transitions.js?v=20260711g"></script>
+<script src="js/animations.js?v=20260711g"></script>
+<script src="js/cards.js?v=20260711g"></script>
+<script src="js/bounce-cards.js?v=20260711g"></script>
+<script src="js/photo-motion.js?v=20260711g"></script>
+<script>
+  function renderPress(t){
+    const line = t.press.words.map(w => `<span>${w}</span>`).join("");
+    document.getElementById("pressTrack").innerHTML = line + line;
+  }
+
+  // Big animated category tiles — each opens shop.html filtered to that line.
+  const CAT_TILES = [
+    { cat:"dresses",   img:"images/product-golden-hour.jpg" },
+    { cat:"outerwear", img:"images/product-camel-coat.jpg" },
+    { cat:"sets",      img:"images/product-blazer-skirt.jpg" },
+    { cat:"basics",    img:"images/product-ribbed-cami.jpg" },
+  ];
+  function catCount(cat){
+    return PRODUCT_ORDER.filter(id => cat === "all" || PRODUCTS[id].category === cat).length;
+  }
+  function renderCatTiles(t){
+    const wrap = document.getElementById("catTiles");
+    wrap.innerHTML = "";
+    CAT_TILES.forEach((c, i) => {
+      const a = document.createElement("a");
+      a.className = "cat-tile";
+      a.href = `shop.html?cat=${c.cat}`;
+      a.innerHTML = `
+        <div class="cat-tile-img" style="background-image:url('${c.img}')"></div>
+        <div class="cat-tile-shade"></div>
+        <div class="cat-tile-info">
+          <span class="cat-tile-count">${catCount(c.cat)} ${t.cats.pieces}</span>
+          <h3>${t.shop[c.cat]}</h3>
+          <span class="cat-tile-cta">${t.cats.shopNow} <i>→</i></span>
+        </div>`;
+      wrap.appendChild(a);
+    });
+    const all = document.createElement("a");
+    all.className = "cat-tile cat-tile-all";
+    all.href = "shop.html?cat=all";
+    all.innerHTML = `
+      <div class="cat-tile-img" style="background-image:url('images/hero-bg.jpg')"></div>
+      <div class="cat-tile-shade"></div>
+      <div class="cat-tile-info">
+        <span class="cat-tile-count">${t.cats.allSub}</span>
+        <h3>${t.cats.allTitle}</h3>
+        <span class="cat-tile-cta">${t.cats.shopNow} <i>→</i></span>
+      </div>`;
+    wrap.appendChild(all);
+    initStagger();
+  }
+
+  function renderLookbook(t){
+    const grid = document.getElementById("lookGrid");
+    grid.innerHTML = "";
+    LOOK_META.forEach((meta, i) => {
+      const l = t.lookbook.looks[i];
+      const a = document.createElement("a");
+      a.className = "look-tile " + meta.cls;
+      a.href = `product.html?id=${meta.productId}`;
+      a.innerHTML = `
+        <img src="${meta.img}" alt="${l.title}" loading="lazy">
+        <div class="look-cap">
+          <div class="l-loc">${l.loc}</div>
+          <div class="l-title">${l.title}</div>
+        </div>
+      `;
+      grid.appendChild(a);
+    });
+    initStagger();
+  }
+
+  function onLanguageChange(t){
+    renderPress(t);
+    renderCatTiles(t);
+    renderLookbook(t);
+  }
+
+  // Photo ticker — endless diagonal wall of archive photos (pure CSS motion).
+  initPhotoTicker(document.getElementById("tickerWall"), [
+    { duration: 52, images: [
+      "images/look-1.jpg","images/look-2.jpg","images/look-3.jpg","images/look-4.jpg",
+      "images/look-5.jpg","images/look-6.jpg","images/look-7.jpg","images/look-8.jpg",
+    ]},
+    { duration: 64, reverse: true, images: [
+      "images/product-golden-hour.jpg","images/product-plaid-slip.jpg","images/product-cutout-halter.jpg",
+      "images/product-camel-coat.jpg","images/product-varsity-set.jpg","images/product-linen-blazer.jpg",
+      "images/product-dune-silk.jpg","images/product-overalls.jpg",
+    ]},
+    { duration: 57, images: [
+      "images/gallery-blazer-skirt-2.jpg","images/gallery-cutout-halter-2.jpg","images/gallery-varsity-set-2.jpg",
+      "images/gallery-plaid-slip-2.jpg","images/gallery-shacket-2.jpg","images/gallery-puffer-2.jpg",
+      "images/gallery-linen-blazer-2.jpg","images/gallery-overalls-2.jpg",
+    ]},
+  ]);
+
+  // Photo trail — self-driving sweep of cards; follows the cursor on hover.
+  initPhotoTrailAuto(
+    document.getElementById("trailLayer"),
+    document.getElementById("trailBand"),
+    [
+      "images/look-2.jpg","images/product-golden-hour.jpg","images/gallery-plaid-slip-2.jpg",
+      "images/product-overalls.jpg","images/look-5.jpg","images/product-cutout-halter.jpg",
+      "images/gallery-shacket-2.jpg","images/product-puffer.jpg","images/look-7.jpg",
+      "images/product-varsity-set.jpg","images/gallery-blazer-skirt-3.jpg","images/product-dune-silk.jpg",
+    ],
+    { speed: 300, threshold: 70, lifetime: 1400 }
+  );
+
+  // New Season orbit — the 8 new arrivals circling as real page animation
+  // (pauses while hovered).
+  initPhotoOrbit(document.getElementById("orbitBand"), [
+    "images/product-cutout-halter.jpg","images/product-plaid-slip.jpg",
+    "images/product-blazer-skirt.jpg","images/product-linen-blazer.jpg",
+    "images/product-varsity-set.jpg","images/product-ribbed-cami.jpg",
+    "images/product-vest-trouser.jpg","images/product-layered-tank.jpg",
+  ], { period: 36 });
+
+  document.getElementById("ctaForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    document.getElementById("ctaNote").textContent = I18N[currentLang].cta.noteSuccess;
+  });
+
+  // Moodboard — BounceCards, triggered when it scrolls into view rather
+  // than on page load (the section usually starts below the fold).
+  const bounceEl = document.getElementById("bounceCards");
+  if(bounceEl && typeof initBounceCards === "function"){
+    let bounceStarted = false;
+    const startBounce = () => {
+      if(bounceStarted) return;
+      bounceStarted = true;
+      initBounceCards(bounceEl, {
+        images: ["images/look-1.jpg", "images/look-2.jpg", "images/look-3.jpg", "images/look-4.jpg", "images/look-7.jpg"],
+        transformStyles: [
+          "rotate(8deg) translate(-160px)",
+          "rotate(4deg) translate(-80px)",
+          "rotate(-3deg)",
+          "rotate(4deg) translate(80px)",
+          "rotate(-8deg) translate(160px)",
+        ],
+        containerWidth: 600,
+        containerHeight: 250,
+        animationDelay: 0.15,
+        animationStagger: 0.08,
+        easeType: "elastic.out(1, 0.6)",
+        enableHover: true,
+      });
+    };
+    if("IntersectionObserver" in window){
+      const bounceIO = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { if(entry.isIntersecting) startBounce(); });
+      }, { threshold: 0.3 });
+      bounceIO.observe(bounceEl);
+    } else {
+      startBounce();
+    }
+  }
+</script>
+</body>
+</html>

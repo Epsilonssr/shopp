@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURELIA — Product</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=20260711g">
+</head>
+<body>
+
+<div class="page-transition-overlay" id="pageTransitionOverlay">
+  <i class="pto-slat" style="--i:0"></i><i class="pto-slat" style="--i:1"></i><i class="pto-slat" style="--i:2"></i><i class="pto-slat" style="--i:3"></i><i class="pto-slat" style="--i:4"></i>
+  <span class="pto-mark">AURELIA</span>
+</div>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">AURELIA</a>
+    <ul class="nav-links">
+      <li><a href="index.html#collection" data-i18n="nav.collection">Collection</a></li>
+      <li><a href="index.html#lookbook" data-i18n="nav.lookbook">Lookbook</a></li>
+      <li><a href="index.html#atelier" data-i18n="nav.atelier">Atelier</a></li>
+      <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-switch" id="langSwitch">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ru">RU</button>
+        <button type="button" data-lang="kz">KZ</button>
+      </div>
+      <a href="index.html#collection" class="nav-cta" data-i18n="nav.cta">Shop the Edit</a>
+      <button class="burger" aria-label="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap breadcrumb">
+  <a href="index.html" data-i18n="common.home">Home</a> /
+  <a href="index.html#collection" data-i18n="nav.collection">Collection</a> /
+  <span id="crumbName"></span>
+</div>
+
+<section class="product-shell">
+  <div class="wrap product-grid">
+    <div class="reveal in">
+      <div class="gallery-main" id="galleryMain"></div>
+      <div class="gallery-thumbs" id="galleryThumbs"></div>
+    </div>
+
+    <div class="product-info reveal in">
+      <span class="tag" id="pTag"></span>
+      <h1 id="pName"></h1>
+      <div class="price" id="pPrice"></div>
+      <p class="desc" id="pDesc"></p>
+
+      <div class="opt-block">
+        <div class="opt-label" data-i18n="productPage.chooseSize">Select Size</div>
+        <div class="size-row" id="sizeRow"></div>
+        <div class="size-note" data-i18n="productPage.sizeGuideNote">Runs true to size. Between sizes? Size up.</div>
+      </div>
+
+      <div class="opt-block">
+        <div class="opt-label" data-i18n="productPage.quantity">Quantity</div>
+        <div class="qty-row">
+          <div class="qty-stepper">
+            <button type="button" id="qtyDown">−</button>
+            <span id="qtyVal">1</span>
+            <button type="button" id="qtyUp">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-actions">
+        <a href="#" class="btn-solid" id="buyNowBtn" data-i18n="productPage.buyNow">Buy Now</a>
+        <a href="#" class="btn-outline" id="addCartBtn" data-i18n="productPage.addToCart">Add to Cart</a>
+      </div>
+
+      <div class="ship-note" data-i18n="productPage.shippingNote">Made to order — ships in 3–4 weeks. Free shipping on all pieces.</div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <h3 class="related-heading" data-i18n="productPage.relatedHeading">You may also like</h3>
+    <div class="related-grid" id="relatedGrid"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-photo"></div>
+  <div class="footer-shade"></div>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">AURELIA</a>
+        <p data-i18n="footer.brandP">Considered ready-to-wear, made in small runs. Cut for movement, built to be worn — not just photographed.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.shop">Shop</h4>
+        <a href="index.html#collection" data-i18n="footer.new">New Arrivals</a>
+        <a href="index.html#collection" data-i18n="footer.evening">Eveningwear</a>
+        <a href="index.html#collection" data-i18n="footer.outer">Outerwear</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.house">House</h4>
+        <a href="index.html#atelier" data-i18n="footer.atelierLink">The Atelier</a>
+        <a href="index.html#lookbook" data-i18n="footer.lookbookLink">Lookbook</a>
+        <a href="index.html#contact" data-i18n="footer.contactLink">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.follow">Follow</h4>
+        <a href="index.html#lookbook" data-i18n="footer.ig">Instagram</a>
+        <a href="index.html#lookbook" data-i18n="footer.pin">Pinterest</a>
+        <a href="index.html#lookbook" data-i18n="footer.tiktok">TikTok</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copy">© 2026 Aurelia. All rights reserved.</span>
+      <span data-i18n="footer.demo">This is a concept brand &amp; demo site — no real products are sold here yet.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js?v=20260711g"></script>
+<script src="js/i18n.js?v=20260711g"></script>
+<script src="js/transitions.js?v=20260711g"></script>
+<script src="js/animations.js?v=20260711g"></script>
+<script src="js/cards.js?v=20260711g"></script>
+<script>
+  const params = new URLSearchParams(location.search);
+  let productId = params.get("id");
+  if(!PRODUCTS[productId]) productId = PRODUCT_ORDER[0];
+
+  const meta = PRODUCTS[productId];
+  let activeImg = 0;
+  let activeSize = meta.sizes[Math.floor(meta.sizes.length / 2)];
+  let qty = 1;
+
+  function renderGallery(){
+    const main = document.getElementById("galleryMain");
+    const multi = meta.gallery.length > 1;
+    const imgs = meta.gallery.map((src, i) =>
+      `<img src="${src}" class="${i === activeImg ? "active" : ""}" alt="">`
+    ).join("");
+    const arrows = multi
+      ? `<button type="button" class="gallery-arrow gallery-arrow-prev" aria-label="Previous photo">&#8249;</button>
+         <button type="button" class="gallery-arrow gallery-arrow-next" aria-label="Next photo">&#8250;</button>
+         <div class="gallery-count">${activeImg + 1} / ${meta.gallery.length}</div>`
+      : "";
+    main.innerHTML = imgs + arrows;
+    main.style.cursor = multi ? "pointer" : "default";
+
+    if(multi){
+      // Arrow buttons are recreated every render (innerHTML wipe), so it's
+      // safe to bind fresh listeners here — the old buttons (and their
+      // listeners) are discarded along with the old markup.
+      main.querySelector(".gallery-arrow-prev").addEventListener("click", (e) => {
+        e.stopPropagation();
+        activeImg = (activeImg - 1 + meta.gallery.length) % meta.gallery.length;
+        renderGallery();
+      });
+      main.querySelector(".gallery-arrow-next").addEventListener("click", (e) => {
+        e.stopPropagation();
+        activeImg = (activeImg + 1) % meta.gallery.length;
+        renderGallery();
+      });
+    }
+
+    const thumbs = document.getElementById("galleryThumbs");
+    if(meta.gallery.length <= 1){
+      thumbs.style.display = "none";
+    } else {
+      thumbs.style.display = "flex";
+      thumbs.innerHTML = meta.gallery.map((src, i) =>
+        `<button type="button" data-i="${i}" class="${i === activeImg ? "active" : ""}"><img src="${src}" alt=""></button>`
+      ).join("");
+      thumbs.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          activeImg = parseInt(btn.dataset.i, 10);
+          renderGallery();
+        });
+      });
+    }
+  }
+
+  function renderSizes(){
+    const row = document.getElementById("sizeRow");
+    row.innerHTML = meta.sizes.map(s =>
+      `<button type="button" data-s="${s}" class="${s === activeSize ? "active" : ""}">${s}</button>`
+    ).join("");
+    row.querySelectorAll("button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeSize = btn.dataset.s;
+        renderSizes();
+      });
+    });
+  }
+
+  function goToCheckout(){
+    const q = new URLSearchParams({ id: productId, size: activeSize, qty: String(qty) });
+    const url = `checkout.html?${q.toString()}`;
+    if(typeof navigateWithTransition === "function") navigateWithTransition(url);
+    else location.href = url;
+  }
+
+  function renderRelated(t){
+    const others = PRODUCT_ORDER.filter(id => id !== productId).slice(0, 3);
+    renderProductGrid(document.getElementById("relatedGrid"), others, t, { badges:true, quickSizes:true });
+  }
+
+  function onLanguageChange(t){
+    const p = t.products[productId];
+    document.title = `AURELIA — ${p.name}`;
+    document.getElementById("crumbName").textContent = p.name;
+    document.getElementById("pTag").textContent = p.tag;
+    document.getElementById("pName").textContent = p.name;
+    document.getElementById("pPrice").textContent = meta.price;
+    document.getElementById("pDesc").textContent = p.description;
+    renderRelated(t);
+  }
+
+  document.getElementById("qtyDown").addEventListener("click", () => {
+    qty = Math.max(1, qty - 1);
+    document.getElementById("qtyVal").textContent = qty;
+  });
+  document.getElementById("qtyUp").addEventListener("click", () => {
+    qty = Math.min(9, qty + 1);
+    document.getElementById("qtyVal").textContent = qty;
+  });
+  document.getElementById("buyNowBtn").addEventListener("click", (e) => { e.preventDefault(); goToCheckout(); });
+  document.getElementById("addCartBtn").addEventListener("click", (e) => { e.preventDefault(); goToCheckout(); });
+
+  // Bound ONCE — #galleryMain itself is never recreated (only its innerHTML
+  // is replaced on every renderGallery() call), so binding this inside
+  // renderGallery() would stack a new listener on every click.
+  document.getElementById("galleryMain").addEventListener("click", (e) => {
+    if(meta.gallery.length <= 1) return;
+    if(e.target.closest(".gallery-arrow")) return; // arrows handle their own click + stopPropagation
+    activeImg = (activeImg + 1) % meta.gallery.length;
+    renderGallery();
+  });
+
+  renderGallery();
+  renderSizes();
+</script>
+</body>
+</html>
